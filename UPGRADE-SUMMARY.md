@@ -1,8 +1,8 @@
-# Glimpse Engine — Upgrade Summary
+# Glimpse — Upgrade Summary
 
 ## What Changed (Plain English)
 
-The Glimpse engine used to work like a simple filter: it matched data to rules by exact string comparison, bucketed time into fixed decades, ran rules once in a single pass, and reported whatever came out. There was no way to know if the results were weak, no mechanism to catch contradictions, and no concept of insight quality.
+The Glimpse used to work like a simple filter: it matched data to rules by exact string comparison, bucketed time into fixed decades, ran rules once in a single pass, and reported whatever came out. There was no way to know if the results were weak, no mechanism to catch contradictions, and no concept of insight quality.
 
 **Now it thinks before it speaks.**
 

@@ -1,7 +1,7 @@
 /**
  * Use Case: Global Innovation Network Analysis
  *
- * Demonstrates the Glimpse engine analyzing a rich dataset of innovations,
+ * Demonstrates the Glimpse analyzing a rich dataset of innovations,
  * inventors, and their relationships across time, domains, and geography.
  *
  * This shows:
@@ -277,7 +277,7 @@ const comprehensiveConfig = {
   ],
 };
 
-console.log("=== Glimpse Engine: Global Innovation Network Analysis ===\n");
+console.log("=== Glimpse: Global Innovation Network Analysis ===\n");
 
 const result = runContextPipeline(innovationData, "json", comprehensiveConfig);
 

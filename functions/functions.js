@@ -1,5 +1,5 @@
 /**
- * Function registry and builtin functions for the Glimpse engine.
+ * Function registry and builtin functions for the Glimpse.
  * Provides the core function evaluation infrastructure for rules.
  */
 

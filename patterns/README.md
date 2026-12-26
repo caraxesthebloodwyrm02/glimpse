@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Pattern Registry system extends the Glimpse engine with reusable analytical patterns that detect common structures in datasets. This transforms the engine from a generic analyzer into a pattern-recognition system that learns from historical data structures.
+The Pattern Registry system extends the Glimpse with reusable analytical patterns that detect common structures in datasets. This transforms the engine from a generic analyzer into a pattern-recognition system that learns from historical data structures.
 
 ## Architecture
 

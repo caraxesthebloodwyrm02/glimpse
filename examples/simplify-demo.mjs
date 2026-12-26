@@ -1,5 +1,5 @@
 /**
- * /simplify — Glimpse Engine Enhanced Pipeline Demo
+ * /simplify — Glimpse Enhanced Pipeline Demo
  *
  * Shows the full upgraded pipeline: fuzzy matching, adaptive bucketing,
  * multi-pass inference, mode detection, insight compression, grounding,
@@ -74,7 +74,7 @@ const config = {
 };
 
 // --- Run the full enhanced pipeline ---
-console.log("=== /simplify — Glimpse Engine Enhanced Pipeline ===\n");
+console.log("=== /simplify — Glimpse Enhanced Pipeline ===\n");
 
 const result = runContextPipeline(data, "json", config, { grounding: true });
 

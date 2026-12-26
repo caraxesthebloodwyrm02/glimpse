@@ -1,5 +1,5 @@
 {
-  "name": "glimpse-engine",
+  "name": "glimpse",
   "version": "0.5.0",
   "type": "module",
   "description": "Millisecond thought-probe visualizer — subtle, synthetic, glanceable",

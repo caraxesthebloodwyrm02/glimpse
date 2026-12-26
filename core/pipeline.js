@@ -1,5 +1,5 @@
 /**
- * Main pipeline orchestration for the Glimpse engine.
+ * Main pipeline orchestration for the Glimpse.
  * Coordinates the full data processing pipeline.
  */
 

@@ -1,5 +1,5 @@
 /**
- * Record parsing utilities for the Glimpse engine.
+ * Record parsing utilities for the Glimpse.
  * Handles JSON and CSV input formats.
  */
 

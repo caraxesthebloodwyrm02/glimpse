@@ -1,5 +1,5 @@
 /**
- * Glimpse Engine - Entry Point
+ * Glimpse - Entry Point
  */
 
 export {

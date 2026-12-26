@@ -324,7 +324,7 @@ const citationConfig = {
   ],
 };
 
-console.log("=== Glimpse Engine: Citation Network Pattern Analysis ===\n");
+console.log("=== Glimpse: Citation Network Pattern Analysis ===\n");
 
 // Run standard pipeline
 const result = runContextPipeline(citationData, "json", citationConfig);

@@ -246,7 +246,7 @@ const startupConfig = {
 // MAIN EXECUTION
 // ============================================================================
 
-console.log("=== Glimpse Engine: Startup Ecosystem Pattern Analysis ===\n");
+console.log("=== Glimpse: Startup Ecosystem Pattern Analysis ===\n");
 
 const result = runContextPipeline(startupData, "json", startupConfig);
 

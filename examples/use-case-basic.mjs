@@ -1,7 +1,7 @@
 /**
  * Use Case: Basic Context Analysis
  *
- * This demonstrates the modularized Glimpse engine processing a simple dataset
+ * This demonstrates the modularized Glimpse processing a simple dataset
  * to identify context lenses and recommend views.
  *
  * Run: node use-case-basic.mjs
@@ -209,7 +209,7 @@ const config = {
   ],
 };
 
-console.log("=== Glimpse Engine Use Case: Basic Context Analysis ===\n");
+console.log("=== Glimpse Use Case: Basic Context Analysis ===\n");
 
 const result = runContextPipeline(sampleData, "json", config);
 
