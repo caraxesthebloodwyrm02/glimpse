@@ -153,7 +153,7 @@ function render() {
 }
 
 function renderHeader() {
-  return `<div class="header"><div><h1><span>Glimpse</span> Dynamic Context Engine</h1><span class="header-badge">${G.version}</span></div><div class="header-meta">${G.fileName ? `${esc(G.fileName)} &middot; ${G.fileType.toUpperCase()}` : "No data loaded"}</div></div>`;
+  return `<div class="header"><div><h1><span>Glimpse</span></h1><span class="header-badge">${G.version}</span></div><div class="header-meta">${G.fileName ? `${esc(G.fileName)} &middot; ${G.fileType.toUpperCase()}` : "No data loaded"}</div></div>`;
 }
 
 function renderPhaseBar() {
@@ -602,7 +602,7 @@ function exportSVG() {
 
 function exportJSON() {
   const payload = {
-    engine: `Glimpse Dynamic Context Engine ${G.version}`,
+    engine: `Glimpse ${G.version}`,
     preset: G.activePreset,
     primaryLens: G.ctx.primaryLens,
     secondaryLenses: G.ctx.secondaryLenses,
