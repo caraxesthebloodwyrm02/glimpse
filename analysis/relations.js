@@ -1,5 +1,5 @@
 /**
- * Relations and evidence management for the Glimpse engine.
+ * Relations and evidence management for the Glimpse.
  * Builds base relations between entities and manages evidence records.
  */
 

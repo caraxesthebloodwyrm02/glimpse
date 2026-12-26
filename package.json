@@ -1,8 +1,32 @@
 {
-  "name": "glimpse-engine",
+  "name": "glimpse",
   "version": "0.5.0",
   "type": "module",
-  "description": "Decision support tool with visualization — fast, synthetic, glanceable",
+  "description": "Millisecond thought-probe visualizer — subtle, synthetic, glanceable",
+  "license": "MIT",
+  "author": "Irfan Kabir",
+  "keywords": [
+    "decision-support",
+    "visualization",
+    "inference",
+    "glanceable"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "core/",
+    "analysis/",
+    "functions/",
+    "utils/",
+    "patterns/",
+    "cli.js",
+    "app.js",
+    "default-master.js",
+    "master-config.js",
+    "pathway-logger.js",
+    "view-specs.js"
+  ],
   "main": "core/engine.js",
   "bin": {
     "glimpse": "./cli.js"
@@ -17,7 +41,7 @@
     "./functions/*": "./functions/*.js"
   },
   "scripts": {
-    "test": "node --test tests/*.test.js",
+    "test": "node --test --test-reporter=./tests/reporter.js tests/*.test.js",
     "glimpse": "node cli.js",
     "demo": "node examples/simplify-demo.mjs",
     "demo:standup": "node cli.js standup",

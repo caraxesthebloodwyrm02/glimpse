@@ -1,5 +1,5 @@
 // core/lending.js — Domain-specific lending analysis module
-// Provides structured lending decision support using glimpse engine
+// Provides structured lending decision support using Glimpse
 
 /**
  * Lending risk factors and their weights

@@ -1,5 +1,5 @@
 /**
- * Record parsing utilities for the Glimpse engine.
+ * Record parsing utilities for the Glimpse.
  * Handles JSON and CSV input formats.
  */
 
@@ -35,10 +35,22 @@ function splitCSVLine(line) {
   const result = [];
   let current = "";
   let inQuotes = false;
-  for (const char of line) {
-    if (char === '"') {
-      inQuotes = !inQuotes;
-    } else if (char === "," && !inQuotes) {
+  for (let i = 0; i < line.length; i++) {
+    const char = line[i];
+    if (inQuotes) {
+      if (char === '"') {
+        if (i + 1 < line.length && line[i + 1] === '"') {
+          current += '"';
+          i++;
+        } else {
+          inQuotes = false;
+        }
+      } else {
+        current += char;
+      }
+    } else if (char === '"') {
+      inQuotes = true;
+    } else if (char === ",") {
       result.push(current);
       current = "";
     } else {

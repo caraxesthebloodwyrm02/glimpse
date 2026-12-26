@@ -1,5 +1,5 @@
 /**
- * Data profiling utilities for the Glimpse engine.
+ * Data profiling utilities for the Glimpse.
  * Analyzes records to build column descriptors and detect dimensions.
  */
 

@@ -1,5 +1,5 @@
 /**
- * Core utilities for the Glimpse engine.
+ * Core utilities for the Glimpse.
  * Pure functions with no external dependencies.
  */
 

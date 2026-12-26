@@ -880,7 +880,8 @@ function topKey(obj) {
  */
 function inferProject(dirs) {
   const projectPrefixes = [
-    { prefix: "glimpse-engine", project: "glimpse-engine" },
+    { prefix: "glimpse", project: "glimpse" },
+    { prefix: "glimpse-engine", project: "glimpse" },
     { prefix: "apiguard", project: "apiguard" },
     { prefix: "GRID-main", project: "GRID-main" },
     { prefix: "afloat-server", project: "afloat-server" },

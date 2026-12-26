@@ -96,7 +96,7 @@ register('energy', {
     { time: "08:00", activity: "Deep work — GRID refactor", energy: 9, clarity: 9, mood: "focused", notes: "Flow state for 2 hours", category: "work" },
     { time: "10:30", activity: "Client call", energy: 6, clarity: 5, mood: "drained", notes: "Scope creep discussion", category: "work" },
     { time: "12:00", activity: "Lunch + walk", energy: 5, clarity: 6, mood: "recovering", notes: "Needed the break", category: "rest" },
-    { time: "14:00", activity: "Glimpse engine work", energy: 7, clarity: 7, mood: "creative", notes: "Good progress on interview module", category: "work" },
+    { time: "14:00", activity: "Glimpse work", energy: 7, clarity: 7, mood: "creative", notes: "Good progress on interview module", category: "work" },
     { time: "16:00", activity: "Email + admin", energy: 4, clarity: 4, mood: "scattered", notes: "Too many context switches", category: "admin" },
     { time: "18:00", activity: "Evening prayer + reflection", energy: 5, clarity: 7, mood: "contemplative", notes: "Good day overall", category: "spiritual" }
   ],
@@ -162,7 +162,7 @@ register('portfolio', {
   data: [
     { name: "GRID Framework", status: "active", health: "strong", lastCommit: "2026-03-13", linesOfCode: 190000, testCoverage: 85, openIssues: 12, category: "framework", revenue: 0, effort: "high", tags: ["python", "ai", "core-product"] },
     { name: "API Guard", status: "stable", health: "excellent", lastCommit: "2026-03-10", linesOfCode: 8500, testCoverage: 100, openIssues: 2, category: "library", revenue: 0, effort: "low", tags: ["python", "resilience", "pypi"] },
-    { name: "Glimpse Engine", status: "building", health: "growing", lastCommit: "2026-03-14", linesOfCode: 6000, testCoverage: 74, openIssues: 0, category: "tool", revenue: 0, effort: "high", tags: ["javascript", "visualization", "decision-support"] },
+    { name: "Glimpse", status: "building", health: "growing", lastCommit: "2026-03-14", linesOfCode: 6000, testCoverage: 74, openIssues: 0, category: "tool", revenue: 0, effort: "high", tags: ["javascript", "visualization", "decision-support"] },
     { name: "MCP Services", status: "active", health: "stable", lastCommit: "2026-03-12", linesOfCode: 15000, testCoverage: 65, openIssues: 8, category: "infrastructure", revenue: 0, effort: "medium", tags: ["typescript", "mcp", "services"] },
     { name: "Client Project A", status: "in-progress", health: "at-risk", lastCommit: "2026-03-08", linesOfCode: 3200, testCoverage: 40, openIssues: 5, category: "freelance", revenue: 450, effort: "medium", tags: ["python", "api", "client-work"] },
     { name: "Client Project B", status: "delivered", health: "complete", lastCommit: "2026-03-01", linesOfCode: 1800, testCoverage: 90, openIssues: 0, category: "freelance", revenue: 280, effort: "done", tags: ["typescript", "frontend", "client-work"] }

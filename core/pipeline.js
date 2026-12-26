@@ -1,5 +1,5 @@
 /**
- * Main pipeline orchestration for the Glimpse engine.
+ * Main pipeline orchestration for the Glimpse.
  * Coordinates the full data processing pipeline.
  */
 
@@ -174,7 +174,7 @@ export function runContextPipeline(rawData, fileType, config, options = {}) {
     secondaryLenses: contextLenses.slice(1),
     viewPreferences,
     clusterBy,
-    clusters: [],
+    clusters: computeClusters({ entities, contextLenses }, clusterBy),
     ruleTraces: ruleState.ruleTraces,
     validationReport: ruleState.validationReport,
     functionInventory: ruleState.registryInventory,

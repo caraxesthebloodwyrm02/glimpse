@@ -1,5 +1,5 @@
 /**
- * Continuous Learning System for Glimpse Engine
+ * Continuous Learning System for Glimpse
  *
  * Four layers, each feeding the next:
  *

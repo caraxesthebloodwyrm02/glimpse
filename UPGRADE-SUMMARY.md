@@ -1,8 +1,8 @@
-# Glimpse Engine — Upgrade Summary
+# Glimpse — Upgrade Summary
 
 ## What Changed (Plain English)
 
-The Glimpse engine used to work like a simple filter: it matched data to rules by exact string comparison, bucketed time into fixed decades, ran rules once in a single pass, and reported whatever came out. There was no way to know if the results were weak, no mechanism to catch contradictions, and no concept of insight quality.
+Glimpse used to work like a simple filter: it matched data to rules by exact string comparison, bucketed time into fixed decades, ran rules once in a single pass, and reported whatever came out. There was no way to know if the results were weak, no mechanism to catch contradictions, and no concept of insight quality.
 
 **Now it thinks before it speaks.**
 
@@ -162,16 +162,24 @@ loadDefinitions(registry, localStorage.getItem("glimpse-custom-defs"));
 ### Run Tests
 
 ```bash
-cd glimpse-engine
+cd glimpse
 node --test tests/similarity.test.js tests/temporal.test.js tests/confidence.test.js tests/compression.test.js
 ```
 
 ### Run Integration Examples
 
 ```bash
-cd glimpse-engine
+cd glimpse
 node examples/use-case-basic.mjs
 node examples/use-case-innovation-network.mjs
 node examples/citation-network.mjs
 node examples/simplify-demo.mjs
 ```
+
+## Acknowledgements
+
+The idea for Glimpse came from an interview between Cleo and Mark,
+about building visualizers at the speed of typing so kids could
+explore cartoons with them.
+
+Thanks to Joji, whose music played the whole way through.

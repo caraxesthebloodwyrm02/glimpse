@@ -1,5 +1,5 @@
 /**
- * Rule evaluation engine for the Glimpse engine.
+ * Rule evaluation engine for the Glimpse.
  * Applies rules to entities, relations, and datasets to derive insights.
  */
 

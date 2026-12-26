@@ -1,5 +1,5 @@
 /**
- * Query parsing and rule compilation for the Glimpse engine.
+ * Query parsing and rule compilation for the Glimpse.
  * Transforms natural language queries into structured intents.
  */
 

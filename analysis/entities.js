@@ -1,5 +1,5 @@
 /**
- * Entity building for the Glimpse engine.
+ * Entity building for the Glimpse.
  * Transforms records into enriched entities with dimensions and metrics.
  */
 
